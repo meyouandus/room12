@@ -155,7 +155,7 @@ section{position:relative}
 .trip figcaption b{font-family:Oswald,sans-serif;font-weight:500;font-size:18px;display:block}
 
 /* partners */
-.logos{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,1.6vw,20px);margin-top:clamp(36px,5vw,56px)}
+.logos{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.6vw,20px);margin-top:clamp(36px,5vw,56px)}
 .logo{background:var(--navy2);border-radius:4px;padding:24px 20px;display:flex;flex-direction:column;gap:18px}
 .logo .mark{height:92px;display:flex;align-items:center}
 .logo .mark img{max-height:56px;max-width:100%;width:auto;object-fit:contain}
@@ -163,6 +163,12 @@ section{position:relative}
 .logo p{margin:0;font-size:15px;line-height:1.5;color:var(--on-navy-2)}
 .logo .tag{font:500 13px/1 Oswald,sans-serif;color:var(--coral)}
 .linked{margin-top:22px;font-size:15px;color:var(--on-navy-2)}
+.founding-band{margin-top:clamp(28px,4vw,44px);display:flex;align-items:center;gap:clamp(20px,3vw,40px);background:var(--navy2);border-top:4px solid var(--coral);border-radius:4px;padding:clamp(20px,3vw,32px) clamp(20px,3vw,36px)}
+.founding-band img{width:96px;height:96px;flex:none;object-fit:contain}
+.founding-band .tag{font:500 13px/1 Oswald,sans-serif;color:var(--coral);margin:0 0 8px;letter-spacing:.06em}
+.founding-band h3{margin:0 0 6px}
+.founding-band p{margin:0;font-size:15px;line-height:1.5;color:var(--on-navy-2)}
+@media (max-width:640px){.founding-band{flex-direction:column;align-items:flex-start}}
 
 /* columns */
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,28px);margin-top:clamp(36px,5vw,56px)}
@@ -289,7 +295,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 /* responsive */
 @media (max-width:980px){
   .logos{grid-template-columns:repeat(2,1fr)}
-  .logos .logo:first-child{grid-column:1/-1}
+  /* six partners fill 3 rows of 2 */
   .steps{grid-template-columns:1fr;gap:26px}
   .steps li{padding:0 0 0 64px;min-height:44px}
   .steps li::before{position:absolute;left:0;top:0}
@@ -416,7 +422,7 @@ body.r12-locked > :not(#r12-gate){display:none}
     <p class="parts"><span>Live Event Spectator Lab</span><span>Venture development · <span class="nw">Routes to market</span></span></p>
     <p class="sub">Scaling creative businesses through AI, immersive tech and live events</p>
     <p class="inv">An invitation to join as a founding partner, challenge partner or co-investor, and work with Liverpool City Region’s creative firms.</p>
-    <p class="who">University of Liverpool (lead) · LJMU · LEX · Adlib · Form</p>
+    <p class="who">University of Liverpool (lead) · LJMU · LEX · Adlib · Form · Liverpool City Council</p>
   </div>
   <div class="scrollcue" aria-hidden="true">Scroll ↓</div>
 </section>
@@ -527,6 +533,15 @@ body.r12-locked > :not(#r12-gate){display:none}
       <div class="logo rise"><div class="mark"><img src="img/lex_off.png" alt="LEX Liverpool"></div><p>Venue partner and landlord: Room 12, the M&amp;S Bank Arena, the Convention Centre and the Exhibition Centre.</p></div>
       <div class="logo rise"><div class="mark"><img src="img/adlib_w.png" alt="Adlib"></div><p>Technical design, integration and studio fit-out, with live-industry know-how and workforce pathways.</p></div>
       <div class="logo rise"><div class="mark"><img class="tall" src="img/form_white.png" alt="Form"></div><p>Leads the venture development and commercialisation workstream.</p></div>
+      <div class="logo rise"><div class="mark"><img src="img/lcc_white.png" alt="Liverpool City Council"></div><p>City partner: links ROOM12 to the city's culture, events and economic growth plans.</p></div>
+    </div>
+    <div class="founding-band rise">
+      <img src="img/dell_white.png" alt="Dell Technologies">
+      <div>
+        <p class="tag">FOUNDING PARTNER</p>
+        <h3>Dell Technologies</h3>
+        <p>Technology partner: computing and AI technology for the studio and for the creative firms ROOM12 supports. Around ten further founding partner places are open.</p>
+      </div>
     </div>
     <p class="linked">Linked programmes: MusicFutures (UKRI creative cluster) · UKRI CoSTAR (application pending)</p>
   </div>
@@ -763,7 +778,7 @@ body.r12-locked > :not(#r12-gate){display:none}
   </div>
 </section>
 </main>
-<footer><div class="wrap"><span>ROOM12 · University of Liverpool (lead) · LJMU · LEX · Adlib · Form</span><span>Hero: AI-generated visualisation by Richard Koeck from Adlib technical drawings. Renders: Adlib. Figures indicative.</span></div></footer>
+<footer><div class="wrap"><span>ROOM12 · University of Liverpool (lead) · LJMU · LEX · Adlib · Form · Liverpool City Council</span><span>Hero: AI-generated visualisation by Richard Koeck from Adlib technical drawings. Renders: Adlib. Figures indicative.</span></div></footer>
 
 <script>
 (function(){
